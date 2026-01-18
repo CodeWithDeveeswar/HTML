@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Forms</title>
+  </head>
+  <body>
+    <form action="./submit.html" method="get">
+      <label for="name">Name:</label>
+      <input
+        type="text"
+        name="name"
+        required
+        id="name"
+        autofocus
+        placeholder="Enter Your Name"
+      /><br />
+      <!-- <label for="name1">
+        Name: <input type="text" required id="name1" autofocus />
+      </label> -->
+
+      <input type="password" /><br />
+
+      <input type="checkbox" checked /><br />
+
+      <input type="color" /><br />
+
+      <input type="date" /><br />
+
+      <input type="datetime-local" /><br />
+
+      <input type="email" /><br />
+
+      <input type="file" /><br />
+
+      <input type="month" /><br />
+
+      <input type="reset" value="reset" /><br />
+
+      <input type="number" min="10" max="15" /><br />
+
+      <input type="tel" /><br />
+
+      <input type="time" /><br />
+
+      <input type="week" /><br />
+
+      <input type="url" /><br />
+
+      <select multiple>
+        <option>USA</option>
+        <option selected>UK</option>
+        <option>Canada</option>
+      </select>
+      <br />
+
+      <textarea cols="30" rows="10"></textarea><br />
+
+      <fieldset>
+        <legend>Form</legend>
+      </fieldset>
+      <br />
+
+      <input list="fruit" />
+      <datalist id="fruit">
+        <option value="Grapes"></option>
+        <option value="Orange"></option>
+        <option value="Pineapple"></option>
+      </datalist>
+      <br />
+
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New HTML Tags</title>
+  </head>
+  <body>
+    <!-- <details> - Use for FAQs, toggle sections. -->
+    <details>
+      <summary>What is HTML?</summary>
+      <p>HTML is Hyper Text Markup Language.</p>
+    </details>
+
+    <br />
+
+    <!-- <dialog> - Use for simple modals. Supported in most modern browsers. -->
+    <dialog open>
+      <h2>Model Title</h2>
+      <p>This is a sample dialog box.</p>
+    </dialog>
+
+    <br />
+
+    <!-- <picture> - Use for responsive images -->
+    <picture>
+      <source
+        media="(max-width:600px)"
+        srcset="https://picsum.photos/seed/picsum/100/100"
+      />
+      <source
+        media="(max-width:991px)"
+        srcset="https://picsum.photos/seed/picsum/200/200"
+      />
+      <img
+        src="https://picsum.photos/seed/picsum/300/300"
+        alt="Static Random Image"
+      />
+    </picture>
+
+    <br />
+
+    <!-- <figure> + <figcaption> - Use for images with captions. Semantic and great for SEO. -->
+    <figure>
+      <img src="https://picsum.photos/id/237/200/300" alt="Dummy Image" />
+      <figcaption>This is a dummy image</figcaption>
+    </figure>
+
+    <br />
+
+    <!-- <progress> - Use to show task progress, file upload status, etc. -->
+    <progress value="50" max="100"></progress><span>50%</span>
+  </body>
+</html>
